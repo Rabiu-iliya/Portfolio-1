@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rabiu Iliya | Premium Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #0f172a;
+  --card: rgba(255,255,255,0.05);
+  --text: #fff;
+  --accent: #38bdf8;
+}
+
+.light {
+  --bg: #f4f4f4;
+  --card: #ffffff;
+  --text: #000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  background: linear-gradient(-45deg, #0f172a, #1e293b, #0ea5e9, #020617);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  backdrop-filter: blur(10px);
+}
+
+nav h1 {
+  color: var(--accent);
+}
+
+nav button {
+  background: var(--accent);
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+/* HERO LAYOUT UPGRADE */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 10%;
+  min-height: 100vh;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+  text-align: left;
+}
+
+.hero-text h2 {
+  font-size: 50px;
+}
+
+.hero-text p {
+  margin-top: 15px;
+  font-size: 20px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #38bdf8;
+  color: black;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* IMAGE SIDE */
+.hero-image {
+  flex: 1;
+  text-align: center;
+}
+
+.hero-image img {
+  width: 300px;
+  height: 300px;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 5px solid #38bdf8;
+  box-shadow: 0 0 40px rgba(56,189,248,0.4);
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 200px;
+    height: 200px;
+    margin-top: 20px;
+  }
+}
+
+
+
+/* SECTION */
+section {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.project {
+  background: var(--card);
+  backdrop-filter: blur(10px);
+  margin: 15px;
+  padding: 20px;
+  width: 280px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.project img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.project:hover {
+  transform: scale(1.05);
+}
+
+/* CONTACT */
+.contact a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: var(--accent);
+  color: black;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+/* FADE */
+.fade {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 1s;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.shapes span {
+  position: absolute;
+  display: block;
+  width: 100px;
+  height: 100px;
+  background: rgba(56,189,248,0.2);
+  animation: float 10s infinite;
+  border-radius: 20px;
+}
+
+.shapes span:nth-child(1) {
+  top: 10%;
+  left: 20%;
+}
+
+.shapes span:nth-child(2) {
+  top: 60%;
+  left: 70%;
+}
+
+.shapes span:nth-child(3) {
+  top: 80%;
+  left: 30%;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-30px); }
+  100% { transform: translateY(0px); }
+}
+.skills {
+  padding: 50px 10%;
+}
+
+.skill {
+  margin: 20px 0;
+}
+
+.bar {
+  background: #1e293b;
+  height: 10px;
+  border-radius: 10px;
+}
+
+.fill {
+  height: 10px;
+  border-radius: 10px;
+  background: #38bdf8;
+}
+
+.html { width: 90%; }
+.css { width: 85%; }
+.js { width: 80%; }
+
+.testimonials {
+  padding: 50px 10%;
+}
+
+.testimonial {
+  background: #1e293b;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+<div class="shapes">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+<nav>
+  <h1>Rabiu Iliya</h1>
+  <button onclick="toggleMode()">Toggle Mode</button>
+</nav>
+
+<div class="hero">
+
+  <div class="hero-text">
+    <h2>Hello, I'm <span>Rabiu Iliya</span></h2>
+    <p id="typing"></p>
+    <a href="mailto:rabiuiliya30@gmail.com" class="btn">Hire Me</a>
+  </div>
+
+  <div class="hero-image">
+    <img src="myphoto.jpg" alt="Rabiu Iliya">
+  </div>
+
+<section class="skills">
+  <h2>My Skills</h2>
+
+  <div class="skill">
+    <p>HTML</p>
+    <div class="bar"><div class="fill html"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>CSS</p>
+    <div class="bar"><div class="fill css"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>JavaScript</p>
+    <div class="bar"><div class="fill js"></div></div>
+  </div>
+
+</section>
+</div>
+<section class="fade">
+  <h2>About Me</h2>
+  <p>I build modern, fast and responsive websites that help businesses grow.</p>
+</section>
+
+<section class="fade">
+  <h2>Projects</h2>
+  <div class="projects">
+
+    <div class="project">
+      <img src="landing_page.png" />
+      <h3>Landing Page</h3>
+      <p>Modern business website</p>
+    </div>
+
+    <div class="project">
+      <img src="portfolio.png" />
+      <h3>Portfolio</h3>
+      <p>Professional portfolio design</p>
+    </div>
+
+  </div>
+</section>
+<section class="testimonials">
+  <h2>What Clients Say</h2>
+
+  <div class="testimonial">
+    <p>"Amazing work! Very fast and professional."</p>
+    <h4>- John D.</h4>
+  </div>
+
+  <div class="testimonial">
+    <p>"Built my website perfectly. Highly recommended!"</p>
+    <h4>- Sarah K.</h4>
+  </div>
+
+</section>
+
+<section class="contact fade">
+  <h2>Contact Me</h2>
+  <a href="mailto: rabiuiliya30@gmail.com">Hire Me</a>
+</section>
+
+<footer>
+  <p>© 2026 Rabiu Iliya</p>
+</footer>
+
+<script>
+// DARK MODE
+function toggleMode() {
+  document.body.classList.toggle("light");
+}
+
+// TYPING
+const words = ["Web Developer", "Freelancer", "Frontend Expert"];
+let i = 0, j = 0, current = "", isDeleting = false;
+
+function type() {
+  current = words[i];
+  document.getElementById("typing").textContent = current.substring(0, j);
+
+  if (!isDeleting && j < current.length) {
+    j++;
+    setTimeout(type, 100);
+  } else if (isDeleting && j > 0) {
+    j--;
+    setTimeout(type, 50);
+  } else {
+    isDeleting = !isDeleting;
+    if (!isDeleting) i = (i + 1) % words.length;
+    setTimeout(type, 1000);
+  }
+}
+type();
+
+// SCROLL
+const fades = document.querySelectorAll('.fade');
+window.addEventListener('scroll', () => {
+  fades.forEach(el => {
+    if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
